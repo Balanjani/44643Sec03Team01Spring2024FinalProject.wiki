@@ -26,14 +26,8 @@ Responsibilities: Designing the models of the app using enums, structs, and clas
 
 SPRINT 02:
 
-Balanjani Kamasani
+Balanjani Kamasani created a visual representation of the Munch Map app's outline.
 
-Illustrated a outline design of the Munch Map app.
+Srinivas Mane has finished explaining the illustrated design in a document.
 
-Srinivas Mane
-
-I had Completed explanation of illustrated design as document.
-
-Tarun Yada
-
-I had categorized the desing and functionalities.
+Tarun Yada categorized the design and its functionalities.
