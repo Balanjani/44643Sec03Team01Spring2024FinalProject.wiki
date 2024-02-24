@@ -31,3 +31,31 @@ Balanjani Kamasani created a visual representation of the Munch Map app's outlin
 Srinivas Mane has finished explaining the illustrated design in a document.
 
 Tarun Yada categorized the design and its functionalities.
+
+SPRINT 03:
+
+Login Screen Implementation:
+
+Objective: Develop a secure and user-friendly login screen for authenticating users.
+
+Achievements:
+Implemented a UI with fields for username/email and password.
+Provided outlets for the UI elements on the login screen to facilitate seamless communication with the underlying code.
+Added the functionality for the username field on the login screen.
+Added secure text entry for the password field to enhance user privacy.
+
+Register Screen Development:
+
+Objective: Create a registration screen to allow new users to sign up.
+
+Achievements:
+Designed an intuitive registration form with fields for essential user information.
+Established connections between the login screen's UI elements and the underlying code by creating outlets for seamless communication.
+
+User Personal Info Screen Enhancement:
+
+Objective: Improve the user personal info screen, enabling users to manage and view their profile information.
+
+Achievements:
+Expanded the existing UI to include additional user details.
+Enabled users to edit and update their personal information.
