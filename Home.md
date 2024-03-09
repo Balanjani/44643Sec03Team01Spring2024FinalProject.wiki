@@ -59,3 +59,9 @@ Objective: Improve the user personal info screen, enabling users to manage and v
 Achievements:
 Expanded the existing UI to include additional user details.
 Enabled users to edit and update their personal information.
+
+SPRINT 04:
+
+Objective: Implemented functionalities for Login page and created a UI screen of Progress Screen
+
+Achievements: As a team we divided our task equally and finished.  
