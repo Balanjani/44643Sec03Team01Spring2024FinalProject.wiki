@@ -64,4 +64,13 @@ SPRINT 04:
 
 Objective: Implemented functionalities for Login page and created a UI screen of Progress Screen
 
-Achievements: As a team, we effectively distributed tasks equally among team members and successfully completed them.  
+Achievements: As a team, we effectively distributed tasks equally among team members and successfully completed them. 
+
+SPRINT 05:
+
+Objective: Updated functionalites for Login page as well as alert message. And implemented functionalities for register page and UserInformation page.
+
+Achievements:
+
+As a team, we effectively distributed code-functionalites in different pages equally among team members and successfully completed them.
+ 
